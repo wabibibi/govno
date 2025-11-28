@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="попка.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Задания по JavaScript</h1>
+    <div class="task-list" id="taskNav"></div>
+
+    <div class="task" id="task1">
+        <h2>1. Визитка</h2>
+    <div class="content">
+        <p><strong>Имя:</strong> Даздраперма</p>
+        <button id="showContactBtn">Показать email</button>
+        <p id="contact" class="hidden">voo4ko@kakashka.com</p>
+        </div>
+    </div>
+
+        <div class="task" id="task2">
+        <h2>2.Счетчик кликов</h2>
+        <div class="content">
+            <button id="clickBtn"> Жмакни меня</button>
+            <button id="resetBtn">Сброс</button>
+            <p>Кликов: <span id="counter">0</span></p>
+        </div>
+    </div>
+    
+    <div class="task" id="task3">
+        <h2>3.Генератор цитат</h2>
+        <div class="content">
+            <blockquote id="quote">Жмакни на "Новая цитата"</blockquote>
+            <button id="newQuoteBtn">Новая цитата</button>
+        </div>
+    </div>
+    
+    <div class="task" id="task4">
+        <h2>4.To-Do List (добавление)</h2>
+        <div class="content">
+            <input type="text" id="taskInput" placeholder="Новая задача">
+            <button id="addTaskBtn">Добавить</button>
+            <ul id="taskList"></ul>
+        </div>
+    </div>
+
+    <div class="task" id="task5">
+        <h2>5.To-Do List (с удалением)</h2>
+        <div class="content">
+            <input type="text" id="taskInput5" placeholder="Новая задача">
+            <button id="addTaskBtn5">Добавить</button>
+            <ul id="taskList5"></ul>
+        </div>
+    </div>
+    
+    <div class="task" id="task6">
+        <h2>6. Калькулятор</h2>
+        <div class="content">
+            <input type="number" id="num1" placeholder="Число 1">
+            <select id="operator">
+                <option value="+"> + </option>
+                <option value="-"> - </option>
+                <option value="*"> x </option>
+                <option value="/"> ÷ </option>
+            </select>
+            <input type="number" id="num2" placeholder="Число 2">
+            <button id="calcBtn"> Вычислить </button>
+            <p id="calcResult"></p>
+        </div>
+    </div>
+    
+    <div class="task" id="task7">
+        <h2>7. Галерея</h2>
+        <div class="content">
+            <img id="mainImg" src="https://placehold.co/300x200?text=Выберите" alt="изображение">
+            <p id="ImgTitle">love</p>
+            <div id="thumbnails"></div>
+            </div>
+    </div>
+    
+    <div class="task" id="task8">
+            <h2>8. Таймер</h2>
+            <div class="content">
+                <input type="number" id="timerSec" min="1" max="600" placeholder="Секунды">
+                <button id="startTimerBtn">Старт</button>
+                <p id="timerDisplay">--:--</p>
+            </div>
+    </div>
+
+    <div class="task" id="task9">
+        <h2>9. Поиск по списку</h2>
+        <div class="content">
+            <input type="text" id="searchInput" placeholder="Поиск....">
+            <ul id="nameList">
+                <li>Аполлон</li>
+                <li> Глеб</li>
+                <li>Заклимена</li>
+                <li>Кравосися</li>
+                <li>Клавдия</li>
+                <li>Мухамед</li>
+                <li>Дик</li>
+                <li>Кукуцапель</li>
+                <li>Тракторина</li>
+                <li>Хрюкин</li>
+                <li> Сосиска</li>
+                <li> Педераст</li>
+                <li>Бутылка</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="task" id="task10">
+        <h2>10. Викторина </h2>
+        <div class="content">
+            <form id="quizForm">
+                <p><strong>Столица Франции?</strong></p>
+                <label><input type="radio" name="q1" value="Париж">Париж</label><br>
+                <label><input type="radio" name="q1" value="Лондон">Лондон</label><br>
+
+                <p><strong>2 + 2 = ?</strong></p>
+                <label><input type="radio" name="q2" value="4">4</label><br>
+                <label><input type="radio" name="q2" value="5">5</label><br>
+
+                <button type="submit">Проверить</button>
+            </form>
+            <div id="quizResult"></div>
+        </div>
+    </div>
+
+    <div class="task" id="task11">
+        <h2>11. Загрузка </h2>
+        <div class="content">
+            <button id="startProgressBtn">Запустить</button>
+            <div class="progress-container"> 
+                <div class="progress-bar" id="progressBar"></div>
+                <span class="progress-text" id="progressText">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="task" id="task12">
+        <h2>12. Угадай число </h2>
+        <div class="content">
+            <p>Загадано число от 1 до 100</p>
+            <input type="number" id="guessInput" min="1" max="100" placeholder="Пиши число, раб">
+            <button id="guessBtn">Проверить</button>
+            <p id="guessHint"></p>
+            <p>Попыток:<span id="attempts">0</span></p>
+            <button id="newGameBtn" class="hidden">Новая игра</button>
+        </div>
+    </div>
+    <script src="кодик.js"></script>
+</body>
+</html>
